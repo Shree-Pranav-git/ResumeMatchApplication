@@ -1,0 +1,100 @@
+{
+  "id": "devops-partial",
+  "description": "DevOps engineer with Docker but not Kubernetes, and Azure instead of AWS/GCP.",
+  "resume": {
+    "headline": "DevOps Engineer",
+    "skills": [
+      "Docker",
+      "Terraform",
+      "Azure",
+      "Bash"
+    ],
+    "experiences": [
+      {
+        "title": "DevOps Engineer",
+        "company": "Granite Retail",
+        "startDate": "2020-08",
+        "endDate": "present",
+        "bullets": [
+          "Containerised 30 services with Docker and moved them to Azure App Service",
+          "Wrote Terraform modules for networks, databases and storage",
+          "Led incident response for production outages and wrote post-mortems"
+        ]
+      }
+    ],
+    "education": []
+  },
+  "job": {
+    "title": "Platform Engineer",
+    "company": "Example Co",
+    "requirements": [
+      {
+        "text": "Docker and Kubernetes",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "Docker",
+          "Kubernetes"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Terraform",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "Terraform"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "A major cloud: AWS or GCP",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "AWS",
+          "GCP"
+        ],
+        "minYears": null,
+        "anyOf": true
+      },
+      {
+        "text": "On-call and incident response",
+        "priority": "NICE_TO_HAVE",
+        "category": "OTHER",
+        "skills": [],
+        "minYears": null,
+        "anyOf": false
+      }
+    ],
+    "responsibilities": []
+  },
+  "expected": [
+    {
+      "requirement": "Docker and Kubernetes",
+      "status": "PARTIAL",
+      "note": "Both are required; only Docker is shown."
+    },
+    {
+      "requirement": "Terraform",
+      "status": "MATCHED",
+      "evidence": "Terraform"
+    },
+    {
+      "requirement": "A major cloud: AWS or GCP",
+      "status": "MISSING",
+      "note": "Azure is a different cloud from the two accepted."
+    },
+    {
+      "requirement": "On-call and incident response",
+      "status": "MATCHED",
+      "evidence": "incident response"
+    }
+  ],
+  "expectedScore": {
+    "min": 40,
+    "max": 75
+  }
+}

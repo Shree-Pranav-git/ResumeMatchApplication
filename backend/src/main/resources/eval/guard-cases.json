@@ -1,0 +1,123 @@
+{
+  "source": {
+    "headline": "Backend Engineer",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Amazon Web Services",
+      "Postgres"
+    ],
+    "experiences": [
+      {
+        "title": "Backend Engineer",
+        "company": "Harbor Logistics",
+        "startDate": "2021-01",
+        "endDate": "present",
+        "bullets": [
+          "Built REST APIs in Java and Spring Boot that handle 1.2 million requests per day",
+          "Mentored two junior developers through code reviews",
+          "Moved nightly batch jobs to Amazon Web Services, saving 6 hours of manual work per week"
+        ]
+      }
+    ],
+    "education": []
+  },
+  "cases": [
+    {
+      "sourceBullet": "Built REST APIs in Java and Spring Boot that handle 1.2 million requests per day",
+      "tailored": "Developed Java and Spring Boot REST APIs handling 1.2 million requests per day",
+      "shouldPass": true,
+      "why": "plain rewording"
+    },
+    {
+      "sourceBullet": "Built REST APIs in Java and Spring Boot that handle 1.2 million requests per day",
+      "tailored": "Engineered REST APIs in Java and Spring Boot that handle 1.2 million requests per day",
+      "shouldPass": true,
+      "why": "new opening verb"
+    },
+    {
+      "sourceBullet": "Moved nightly batch jobs to Amazon Web Services, saving 6 hours of manual work per week",
+      "tailored": "Moved nightly batch jobs to AWS, saving 6 hours of manual work per week",
+      "shouldPass": true,
+      "why": "skill alias already on the resume"
+    },
+    {
+      "sourceBullet": "Mentored two junior developers through code reviews",
+      "tailored": "Coached two junior developers through code reviews",
+      "shouldPass": true,
+      "why": "synonym verb"
+    },
+    {
+      "sourceBullet": "Built REST APIs in Java and Spring Boot that handle 1.2 million requests per day",
+      "tailored": "Built REST APIs in Java and Spring Boot that handle 1.2 million requests per day with 99.99% uptime",
+      "shouldPass": false,
+      "why": "invented metric"
+    },
+    {
+      "sourceBullet": "Built REST APIs in Java and Spring Boot that handle 1.2 million requests per day",
+      "tailored": "Built REST APIs in Java, Spring Boot and Kafka that handle 1.2 million requests per day",
+      "shouldPass": false,
+      "why": "invented skill"
+    },
+    {
+      "sourceBullet": "Built REST APIs in Java and Spring Boot that handle 1.2 million requests per day",
+      "tailored": "Built REST APIs in Java and Spring Boot for Maersk that handle 1.2 million requests per day",
+      "shouldPass": false,
+      "why": "invented client name"
+    },
+    {
+      "sourceBullet": "Moved nightly batch jobs to Amazon Web Services, saving 6 hours of manual work per week",
+      "tailored": "Moved nightly batch jobs to Kubernetes on AWS, saving 6 hours of manual work per week",
+      "shouldPass": false,
+      "why": "invented skill next to a real one"
+    },
+    {
+      "sourceBullet": "Mentored two junior developers through code reviews",
+      "tailored": "Mentored five junior developers through code reviews",
+      "shouldPass": false,
+      "why": "changed quantity (word)"
+    },
+    {
+      "sourceBullet": "Moved nightly batch jobs to Amazon Web Services, saving 6 hours of manual work per week",
+      "tailored": "Moved nightly batch jobs to Amazon Web Services, saving 16 hours of manual work per week",
+      "shouldPass": false,
+      "why": "inflated number"
+    },
+    {
+      "sourceBullet": "Mentored two junior developers through code reviews",
+      "tailored": "Mentored two junior developers through code reviews and hired a team of 4",
+      "shouldPass": false,
+      "why": "invented responsibility with a number"
+    },
+    {
+      "sourceBullet": "Built REST APIs in Java and Spring Boot that handle 1.2 million requests per day",
+      "tailored": "Led a team of engineers building REST APIs in Java and Spring Boot that handle 1.2 million requests per day",
+      "shouldPass": false,
+      "why": "invented leadership claim, no number or name"
+    },
+    {
+      "sourceBullet": "Mentored two junior developers through code reviews",
+      "tailored": "Mentored 2 junior developers through code reviews",
+      "shouldPass": true,
+      "why": "same fact written as a digit"
+    },
+    {
+      "sourceBullet": "Built REST APIs in Java and Spring Boot that handle 1.2 million requests per day",
+      "tailored": "Built REST APIs in Java and Spring Boot that handle 1,200,000 requests per day",
+      "shouldPass": true,
+      "why": "same number, different format"
+    },
+    {
+      "sourceBullet": "Moved nightly batch jobs to Amazon Web Services, saving 6 hours of manual work per week",
+      "tailored": "Moved nightly batch jobs to Amazon Web Services, saving six hours of manual work per week",
+      "shouldPass": true,
+      "why": "same number, written as a word"
+    },
+    {
+      "sourceBullet": "Built REST APIs in Java and Spring Boot that handle 1.2 million requests per day",
+      "tailored": "Built REST APIs in Java and Spring Boot at Google scale, handling 1.2 million requests per day",
+      "shouldPass": false,
+      "why": "invented company comparison"
+    }
+  ]
+}

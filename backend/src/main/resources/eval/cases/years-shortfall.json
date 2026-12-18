@@ -1,0 +1,92 @@
+{
+  "id": "years-shortfall",
+  "description": "Python developer with 3.5 years of Python when the job asks for 4+, and 3 years of Django when it asks for 5+.",
+  "resume": {
+    "headline": "Python Developer",
+    "skills": [
+      "Python",
+      "Django",
+      "PostgreSQL"
+    ],
+    "experiences": [
+      {
+        "title": "Python Developer",
+        "company": "Fernway Travel",
+        "startDate": "2024-01",
+        "endDate": "present",
+        "bullets": [
+          "Built booking APIs in Python and Django REST Framework",
+          "Wrote PostgreSQL migrations and data backfills"
+        ]
+      },
+      {
+        "title": "Junior Developer",
+        "company": "Fernway Travel",
+        "startDate": "2023-07",
+        "endDate": "2023-12",
+        "bullets": [
+          "Automated invoice reports with Python scripts"
+        ]
+      }
+    ],
+    "education": []
+  },
+  "job": {
+    "title": "Senior Python Engineer",
+    "company": "Example Co",
+    "requirements": [
+      {
+        "text": "4+ years of Python",
+        "priority": "MUST_HAVE",
+        "category": "EXPERIENCE",
+        "skills": [
+          "Python"
+        ],
+        "minYears": 4,
+        "anyOf": false
+      },
+      {
+        "text": "5+ years building web applications with Django",
+        "priority": "MUST_HAVE",
+        "category": "EXPERIENCE",
+        "skills": [
+          "Django"
+        ],
+        "minYears": 5,
+        "anyOf": false
+      },
+      {
+        "text": "PostgreSQL",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "PostgreSQL"
+        ],
+        "minYears": null,
+        "anyOf": false
+      }
+    ],
+    "responsibilities": []
+  },
+  "expected": [
+    {
+      "requirement": "4+ years of Python",
+      "status": "PARTIAL",
+      "note": "2023-07 to 2026-12 is 3.5 years: close, but below the stated minimum."
+    },
+    {
+      "requirement": "5+ years building web applications with Django",
+      "status": "MISSING",
+      "note": "About 3 years of Django against 5 asked; a recruiter would treat this as not met."
+    },
+    {
+      "requirement": "PostgreSQL",
+      "status": "MATCHED",
+      "evidence": "PostgreSQL"
+    }
+  ],
+  "expectedScore": {
+    "min": 40,
+    "max": 75
+  }
+}

@@ -1,0 +1,27 @@
+Jordan Avery
+jordan.avery@example.com | +1 555 0100 | Springfield
+
+Backend Software Engineer
+
+SKILLS
+Java, Spring Boot, JS, Postgres, Docker, Git, REST, JUnit, Python, React
+
+EXPERIENCE
+
+Software Engineer - Brightline Payments
+March 2022 - Present
+- Built REST APIs in Java and Spring Boot that process 1.2 million card payments per day
+- Cut p95 API latency from 480 ms to 120 ms by adding Redis caching and query indexes in Postgres
+- Added a support-ticket summariser that calls the OpenAI API and stores embeddings for similar-ticket search
+- Packaged services in Docker containers and set up GitHub Actions pipelines for automated deploys
+- Wrote JUnit and Testcontainers tests that raised coverage from 55% to 85%
+
+Junior Developer - Cedar Health
+July 2019 - February 2022
+- Maintained a patient scheduling system written in Java 11 and Spring MVC
+- Built a React dashboard in JS for clinic managers to track appointment no-shows
+- Migrated nightly batch jobs from cron scripts to Spring Batch, removing 3 hours of manual work per week
+- Joined the on-call rotation and wrote runbooks for the 5 most common production incidents
+
+EDUCATION
+BSc Computer Science, University of Lakeside, 2019

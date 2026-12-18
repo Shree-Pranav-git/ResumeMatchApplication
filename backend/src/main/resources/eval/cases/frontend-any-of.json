@@ -1,0 +1,118 @@
+{
+  "id": "frontend-any-of",
+  "description": "Frontend developer; one requirement accepts any one of three frameworks.",
+  "resume": {
+    "headline": "Frontend Developer",
+    "skills": [
+      "React",
+      "TS",
+      "Tailwind",
+      "Jest"
+    ],
+    "experiences": [
+      {
+        "title": "Frontend Developer",
+        "company": "Pebble Finance",
+        "startDate": "2021-09",
+        "endDate": "present",
+        "bullets": [
+          "Built a React and TS dashboard for personal budgeting used by 50,000 people",
+          "Styled components with Tailwind and a shared design system",
+          "Fixed accessibility issues to meet WCAG 2.1 AA",
+          "Added Jest and Playwright tests to the release pipeline"
+        ]
+      }
+    ],
+    "education": []
+  },
+  "job": {
+    "title": "Frontend Engineer",
+    "company": "Example Co",
+    "requirements": [
+      {
+        "text": "A modern JavaScript framework (React, Vue or Angular)",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "React",
+          "Vue",
+          "Angular"
+        ],
+        "minYears": null,
+        "anyOf": true
+      },
+      {
+        "text": "TypeScript",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "TypeScript"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Strong CSS skills",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "CSS"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Accessibility (WCAG)",
+        "priority": "NICE_TO_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "WCAG"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "GraphQL",
+        "priority": "NICE_TO_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "GraphQL"
+        ],
+        "minYears": null,
+        "anyOf": false
+      }
+    ],
+    "responsibilities": []
+  },
+  "expected": [
+    {
+      "requirement": "A modern JavaScript framework (React, Vue or Angular)",
+      "status": "MATCHED",
+      "evidence": "React",
+      "note": "Any one of the three is enough."
+    },
+    {
+      "requirement": "TypeScript",
+      "status": "MATCHED",
+      "evidence": "TS"
+    },
+    {
+      "requirement": "Strong CSS skills",
+      "status": "MATCHED",
+      "evidence": "Tailwind"
+    },
+    {
+      "requirement": "Accessibility (WCAG)",
+      "status": "MATCHED",
+      "evidence": "WCAG"
+    },
+    {
+      "requirement": "GraphQL",
+      "status": "MISSING"
+    }
+  ],
+  "expectedScore": {
+    "min": 80,
+    "max": 100
+  }
+}

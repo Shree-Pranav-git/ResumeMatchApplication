@@ -1,0 +1,22 @@
+{
+  "title": "Backend Engineer, AI Platform",
+  "company": "Northwind Analytics",
+  "requirements": [
+    { "text": "4+ years of professional software development experience with Java", "priority": "MUST_HAVE", "category": "EXPERIENCE", "skills": ["Java"], "minYears": 4 },
+    { "text": "Strong experience with Spring Boot", "priority": "MUST_HAVE", "category": "SKILL", "skills": ["Spring Boot"], "minYears": null },
+    { "text": "Experience with PostgreSQL or another relational database", "priority": "MUST_HAVE", "category": "SKILL", "skills": ["PostgreSQL"], "minYears": null },
+    { "text": "Hands-on experience with Docker and Kubernetes", "priority": "MUST_HAVE", "category": "SKILL", "skills": ["Docker", "Kubernetes"], "minYears": null },
+    { "text": "Experience building with LLM APIs (OpenAI, Anthropic or similar)", "priority": "MUST_HAVE", "category": "SKILL", "skills": ["LLM"], "minYears": null },
+    { "text": "Bachelor's degree in Computer Science or a related field", "priority": "MUST_HAVE", "category": "EDUCATION", "skills": [], "minYears": null },
+    { "text": "Experience with vector databases such as pgvector", "priority": "NICE_TO_HAVE", "category": "SKILL", "skills": ["vector databases", "pgvector"], "minYears": null },
+    { "text": "Familiarity with Apache Kafka", "priority": "NICE_TO_HAVE", "category": "SKILL", "skills": ["Kafka"], "minYears": null },
+    { "text": "Frontend experience with React and TypeScript", "priority": "NICE_TO_HAVE", "category": "SKILL", "skills": ["React", "TypeScript"], "minYears": null },
+    { "text": "AWS certification", "priority": "NICE_TO_HAVE", "category": "CERTIFICATION", "skills": ["AWS"], "minYears": null }
+  ],
+  "responsibilities": [
+    "Design and build REST APIs and microservices in Java and Spring Boot",
+    "Integrate large language models into product features using retrieval-augmented generation",
+    "Own the reliability of services in production, including monitoring and on-call",
+    "Work with product managers and data scientists to ship features every sprint"
+  ]
+}

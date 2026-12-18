@@ -1,0 +1,94 @@
+# Default profile: OpenAI for chat + embeddings, H2 in-memory database, in-memory vector store.
+# Nothing persists across restarts in this profile, which suits trying the app with real resumes.
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: resume-match
+  config:
+    import:
+      - optional:file:.env[.properties]
+      - optional:file:../.env[.properties]
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+  datasource:
+    url: jdbc:h2:mem:resumematch;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+  sql:
+    init:
+      mode: always
+  ai:
+    model:
+      # Only chat and embeddings are used; switch off the other OpenAI clients.
+      image: none
+      audio:
+        speech: none
+        transcription: none
+      moderation: none
+      decision: none
+    openai:
+      # Read from the environment. Never put a key in this file.
+      api-key: ${OPENAI_API_KEY:}
+      base-url: ${OPENAI_BASE_URL:https://api.openai.com}
+      chat:
+        options:
+          model: ${OPENAI_CHAT_MODEL:gpt-4.1-mini}
+          temperature: 0.0
+      embedding:
+        options:
+          model: ${OPENAI_EMBEDDING_MODEL:text-embedding-3-small}
+
+resumematch:
+  max-attempts: 3            # structured-output attempts (1 try + 2 repairs)
+  retention-hours: 24        # parsed resumes are deleted automatically after this
+  semantic-low: 0.30         # similarity at or below this = no meaning credit
+  semantic-high: 0.55        # similarity at or above this = full meaning credit
+  skill-similarity: 0.80     # embedding similarity needed to call two skill names "related"
+  evidence-per-requirement: 3
+  vector-dimensions: 1536    # must match the embedding model (text-embedding-3-small = 1536)
+
+logging:
+  level:
+    com.resumematch: INFO
+
+---
+# Postgres / Supabase: --spring.profiles.active=postgres
+spring:
+  config:
+    activate:
+      on-profile: postgres
+  datasource:
+    url: ${DATABASE_URL}
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
+
+---
+# Evaluation: --spring.profiles.active=eval  (real embeddings)  or  eval,demo  (offline)
+spring:
+  config:
+    activate:
+      on-profile: eval
+  main:
+    web-application-type: none
+resumematch:
+  eval-output-dir: eval-reports
+
+---
+# Offline demo: --spring.profiles.active=demo  (no API key; canned answers, see DemoChatModel)
+spring:
+  config:
+    activate:
+      on-profile: demo
+  ai:
+    model:
+      chat: none
+      embedding: none
+resumematch:
+  # The word-hashing demo embeddings score lower than real ones, so the bands are lower too.
+  semantic-low: 0.10
+  semantic-high: 0.35
+  skill-similarity: 0.90

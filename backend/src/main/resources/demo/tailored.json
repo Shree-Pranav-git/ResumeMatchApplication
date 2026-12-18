@@ -1,0 +1,41 @@
+{
+  "headline": "Backend Software Engineer (Java, Spring Boot, LLM features)",
+  "summary": "Backend engineer building Java and Spring Boot REST APIs that process 1.2 million card payments per day. Added an OpenAI-powered support-ticket summariser with embeddings for similar-ticket search.",
+  "skills": ["Java", "Spring Boot", "Postgres", "Docker", "REST", "JUnit", "Git", "JS", "React", "Python"],
+  "experiences": [
+    {
+      "title": "Software Engineer",
+      "company": "Brightline Payments",
+      "startDate": "2022-03",
+      "endDate": "present",
+      "bullets": [
+        { "text": "Built Java and Spring Boot REST APIs that process 1.2 million card payments per day",
+          "sourceBullet": "Built REST APIs in Java and Spring Boot that process 1.2 million card payments per day" },
+        { "text": "Built a support-ticket summariser on the OpenAI API, storing embeddings to power similar-ticket search",
+          "sourceBullet": "Added a support-ticket summariser that calls the OpenAI API and stores embeddings for similar-ticket search" },
+        { "text": "Cut p95 API latency from 480 ms to 120 ms with Redis caching and PostgreSQL query indexes",
+          "sourceBullet": "Cut p95 API latency from 480 ms to 120 ms by adding Redis caching and query indexes in Postgres" },
+        { "text": "Containerised services with Docker and automated deploys with GitHub Actions pipelines",
+          "sourceBullet": "Packaged services in Docker containers and set up GitHub Actions pipelines for automated deploys" },
+        { "text": "Raised test coverage from 55% to 85% with JUnit and Testcontainers tests",
+          "sourceBullet": "Wrote JUnit and Testcontainers tests that raised coverage from 55% to 85%" }
+      ]
+    },
+    {
+      "title": "Junior Developer",
+      "company": "Cedar Health",
+      "startDate": "2019-07",
+      "endDate": "2022-02",
+      "bullets": [
+        { "text": "Maintained a Java 11 and Spring MVC patient scheduling system",
+          "sourceBullet": "Maintained a patient scheduling system written in Java 11 and Spring MVC" },
+        { "text": "Joined the production on-call rotation and wrote runbooks for the 5 most common incidents",
+          "sourceBullet": "Joined the on-call rotation and wrote runbooks for the 5 most common production incidents" },
+        { "text": "Migrated nightly batch jobs from cron scripts to Spring Batch, removing 3 hours of manual work per week",
+          "sourceBullet": "Migrated nightly batch jobs from cron scripts to Spring Batch, removing 3 hours of manual work per week" },
+        { "text": "Built a React and JavaScript dashboard for clinic managers to track appointment no-shows",
+          "sourceBullet": "Built a React dashboard in JS for clinic managers to track appointment no-shows" }
+      ]
+    }
+  ]
+}

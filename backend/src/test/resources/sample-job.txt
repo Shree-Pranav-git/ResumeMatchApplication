@@ -1,0 +1,26 @@
+Backend Engineer, AI Platform - Northwind Analytics
+
+About the role
+Northwind Analytics is building AI features into our reporting product. You will design and run the Java services that power search, summarisation and recommendations for 2,000 business customers.
+
+What you'll do
+- Design and build REST APIs and microservices in Java and Spring Boot
+- Integrate large language models into product features using retrieval-augmented generation
+- Own the reliability of services in production, including monitoring and on-call
+- Work with product managers and data scientists to ship features every sprint
+
+Requirements
+- 4+ years of professional software development experience with Java
+- Strong experience with Spring Boot
+- Experience with PostgreSQL or another relational database
+- Hands-on experience with Docker and Kubernetes
+- Experience building with LLM APIs (OpenAI, Anthropic or similar)
+- Bachelor's degree in Computer Science or a related field
+
+Nice to have
+- Experience with vector databases such as pgvector
+- Familiarity with Apache Kafka
+- Frontend experience with React and TypeScript
+- AWS certification
+
+We offer flexible hours, a learning budget and 25 days of holiday.

@@ -1,0 +1,130 @@
+{
+  "id": "data-engineer-semantic",
+  "description": "Data engineer; some requirements describe work in words that the resume phrases differently.",
+  "resume": {
+    "headline": "Data Engineer",
+    "skills": [
+      "Python",
+      "Airflow",
+      "Kafka",
+      "BigQuery",
+      "dbt"
+    ],
+    "experiences": [
+      {
+        "title": "Data Engineer",
+        "company": "Tidewater Energy",
+        "startDate": "2020-05",
+        "endDate": "present",
+        "bullets": [
+          "Built nightly ETL jobs in Airflow and real-time ingestion from smart meters with Kafka",
+          "Modelled the sales warehouse in BigQuery with dbt",
+          "Wrote data quality checks in Python that block bad loads"
+        ]
+      }
+    ],
+    "education": []
+  },
+  "job": {
+    "title": "Data Engineer",
+    "company": "Example Co",
+    "requirements": [
+      {
+        "text": "Experience building batch and streaming data pipelines",
+        "priority": "MUST_HAVE",
+        "category": "EXPERIENCE",
+        "skills": [],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Python",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "Python"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Orchestration with Airflow or Dagster",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "Airflow",
+          "Dagster"
+        ],
+        "minYears": null,
+        "anyOf": true
+      },
+      {
+        "text": "Data warehouse modelling in Snowflake, BigQuery or Redshift",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "Snowflake",
+          "BigQuery",
+          "Redshift"
+        ],
+        "minYears": null,
+        "anyOf": true
+      },
+      {
+        "text": "Apache Spark",
+        "priority": "NICE_TO_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "Spark"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Ensuring data quality and reliability",
+        "priority": "NICE_TO_HAVE",
+        "category": "OTHER",
+        "skills": [],
+        "minYears": null,
+        "anyOf": false
+      }
+    ],
+    "responsibilities": []
+  },
+  "expected": [
+    {
+      "requirement": "Experience building batch and streaming data pipelines",
+      "status": "MATCHED",
+      "evidence": "ETL",
+      "note": "Same work, different words: needs semantic matching."
+    },
+    {
+      "requirement": "Python",
+      "status": "MATCHED",
+      "evidence": "Python"
+    },
+    {
+      "requirement": "Orchestration with Airflow or Dagster",
+      "status": "MATCHED",
+      "evidence": "Airflow"
+    },
+    {
+      "requirement": "Data warehouse modelling in Snowflake, BigQuery or Redshift",
+      "status": "MATCHED",
+      "evidence": "BigQuery"
+    },
+    {
+      "requirement": "Apache Spark",
+      "status": "MISSING"
+    },
+    {
+      "requirement": "Ensuring data quality and reliability",
+      "status": "MATCHED",
+      "evidence": "data quality"
+    }
+  ],
+  "expectedScore": {
+    "min": 80,
+    "max": 100
+  }
+}

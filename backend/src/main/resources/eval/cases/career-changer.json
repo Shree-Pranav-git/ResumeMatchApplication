@@ -1,0 +1,118 @@
+{
+  "id": "career-changer",
+  "description": "Marketing analyst applying for a backend engineering job: most requirements are genuinely missing.",
+  "resume": {
+    "headline": "Marketing Analyst",
+    "skills": [
+      "SQL",
+      "Excel",
+      "Google Analytics",
+      "Copywriting"
+    ],
+    "experiences": [
+      {
+        "title": "Marketing Analyst",
+        "company": "Bloom Cosmetics",
+        "startDate": "2020-03",
+        "endDate": "present",
+        "bullets": [
+          "Wrote SQL queries in BigQuery to build weekly campaign performance reports",
+          "Ran A/B tests on email subject lines, lifting open rates by 12%",
+          "Presented quarterly results to the leadership team"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Westfield College",
+        "degree": "BA",
+        "field": "Communications",
+        "graduationYear": "2019"
+      }
+    ]
+  },
+  "job": {
+    "title": "Backend Engineer",
+    "company": "Example Co",
+    "requirements": [
+      {
+        "text": "2+ years of Java or Kotlin",
+        "priority": "MUST_HAVE",
+        "category": "EXPERIENCE",
+        "skills": [
+          "Java",
+          "Kotlin"
+        ],
+        "minYears": 2,
+        "anyOf": true
+      },
+      {
+        "text": "Designing REST APIs",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "REST APIs"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Writing SQL",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "SQL"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Experience with Docker",
+        "priority": "NICE_TO_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "Docker"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Clear communication with non-technical stakeholders",
+        "priority": "NICE_TO_HAVE",
+        "category": "OTHER",
+        "skills": [],
+        "minYears": null,
+        "anyOf": false
+      }
+    ],
+    "responsibilities": []
+  },
+  "expected": [
+    {
+      "requirement": "2+ years of Java or Kotlin",
+      "status": "MISSING"
+    },
+    {
+      "requirement": "Designing REST APIs",
+      "status": "MISSING"
+    },
+    {
+      "requirement": "Writing SQL",
+      "status": "MATCHED",
+      "evidence": "SQL"
+    },
+    {
+      "requirement": "Experience with Docker",
+      "status": "MISSING"
+    },
+    {
+      "requirement": "Clear communication with non-technical stakeholders",
+      "status": "MATCHED",
+      "evidence": "Presented"
+    }
+  ],
+  "expectedScore": {
+    "min": 10,
+    "max": 45
+  }
+}

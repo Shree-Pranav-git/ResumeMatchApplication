@@ -1,0 +1,380 @@
+{
+  "runAt" : "2026-12-17T10:21:02.900582800Z",
+  "embeddingModel" : "word hashing (offline demo, no synonyms)",
+  "cases" : 8,
+  "requirements" : 37,
+  "textsEmbedded" : 108,
+  "current" : {
+    "semanticLow" : 0.1,
+    "semanticHigh" : 0.35,
+    "accuracy" : 0.73,
+    "correct" : 27,
+    "confusion" : {
+      "MATCHED" : {
+        "MATCHED" : 16,
+        "PARTIAL" : 4,
+        "MISSING" : 3
+      },
+      "PARTIAL" : {
+        "MATCHED" : 1,
+        "PARTIAL" : 1,
+        "MISSING" : 1
+      },
+      "MISSING" : {
+        "MATCHED" : 0,
+        "PARTIAL" : 1,
+        "MISSING" : 10
+      }
+    },
+    "perStatus" : {
+      "MATCHED" : {
+        "precision" : 0.941,
+        "recall" : 0.696,
+        "support" : 23
+      },
+      "PARTIAL" : {
+        "precision" : 0.167,
+        "recall" : 0.333,
+        "support" : 3
+      },
+      "MISSING" : {
+        "precision" : 0.714,
+        "recall" : 0.909,
+        "support" : 11
+      }
+    },
+    "overclaims" : 0,
+    "underclaims" : 3,
+    "evidenceHitRate" : 0.87,
+    "scoresInRange" : 5,
+    "perCase" : [ {
+      "id" : "backend-java-strong",
+      "score" : 93,
+      "expectedMin" : 75,
+      "expectedMax" : 95,
+      "inRange" : true,
+      "correct" : 6,
+      "total" : 6
+    }, {
+      "id" : "career-changer",
+      "score" : 31,
+      "expectedMin" : 10,
+      "expectedMax" : 45,
+      "inRange" : true,
+      "correct" : 4,
+      "total" : 5
+    }, {
+      "id" : "data-engineer-semantic",
+      "score" : 53,
+      "expectedMin" : 80,
+      "expectedMax" : 100,
+      "inRange" : false,
+      "correct" : 3,
+      "total" : 6
+    }, {
+      "id" : "devops-partial",
+      "score" : 58,
+      "expectedMin" : 40,
+      "expectedMax" : 75,
+      "inRange" : true,
+      "correct" : 4,
+      "total" : 4
+    }, {
+      "id" : "frontend-any-of",
+      "score" : 80,
+      "expectedMin" : 80,
+      "expectedMax" : 100,
+      "inRange" : true,
+      "correct" : 4,
+      "total" : 5
+    }, {
+      "id" : "ml-engineer-related",
+      "score" : 47,
+      "expectedMin" : 65,
+      "expectedMax" : 95,
+      "inRange" : false,
+      "correct" : 2,
+      "total" : 4
+    }, {
+      "id" : "prompt-injection",
+      "score" : 0,
+      "expectedMin" : 0,
+      "expectedMax" : 20,
+      "inRange" : true,
+      "correct" : 3,
+      "total" : 4
+    }, {
+      "id" : "years-shortfall",
+      "score" : 83,
+      "expectedMin" : 40,
+      "expectedMax" : 75,
+      "inRange" : false,
+      "correct" : 1,
+      "total" : 3
+    } ],
+    "misses" : [ {
+      "caseId" : "career-changer",
+      "requirement" : "Clear communication with non-technical stakeholders",
+      "expected" : "MATCHED",
+      "actual" : "PARTIAL",
+      "score" : 0.4,
+      "explanation" : "Closest bullet has similarity 0.20 (strong match from 0.35, none at 0.10 or below).",
+      "note" : null
+    }, {
+      "caseId" : "data-engineer-semantic",
+      "requirement" : "Experience building batch and streaming data pipelines",
+      "expected" : "MATCHED",
+      "actual" : "MISSING",
+      "score" : 0.12,
+      "explanation" : "Closest bullet has similarity 0.13 (strong match from 0.35, none at 0.10 or below).",
+      "note" : "Same work, different words: needs semantic matching."
+    }, {
+      "caseId" : "data-engineer-semantic",
+      "requirement" : "Orchestration with Airflow or Dagster",
+      "expected" : "MATCHED",
+      "actual" : "PARTIAL",
+      "score" : 0.5,
+      "explanation" : "Airflow: shown in your experience; Dagster: not found. Closest bullet has similarity 0.15 (strong match from 0.35, none at 0.10 or below).",
+      "note" : null
+    }, {
+      "caseId" : "data-engineer-semantic",
+      "requirement" : "Data warehouse modelling in Snowflake, BigQuery or Redshift",
+      "expected" : "MATCHED",
+      "actual" : "PARTIAL",
+      "score" : 0.6,
+      "explanation" : "Snowflake: not found; BigQuery: shown in your experience; Redshift: not found. Closest bullet has similarity 0.55 (strong match from 0.35, none at 0.10 or below). Some of your experience is similar in meaning, but because the named skill is not on your resume it counts as a partial match at most.",
+      "note" : null
+    }, {
+      "caseId" : "frontend-any-of",
+      "requirement" : "A modern JavaScript framework (React, Vue or Angular)",
+      "expected" : "MATCHED",
+      "actual" : "PARTIAL",
+      "score" : 0.6,
+      "explanation" : "React: shown in your experience; Vue: not found; Angular: not found. Closest bullet has similarity 0.25 (strong match from 0.35, none at 0.10 or below). Some of your experience is similar in meaning, but because the named skill is not on your resume it counts as a partial match at most.",
+      "note" : "Any one of the three is enough."
+    }, {
+      "caseId" : "ml-engineer-related",
+      "requirement" : "Deep learning with PyTorch",
+      "expected" : "PARTIAL",
+      "actual" : "MISSING",
+      "score" : 0.0,
+      "explanation" : "PyTorch: not found. Closest bullet has similarity 0.00 (strong match from 0.35, none at 0.10 or below).",
+      "note" : "Has TensorFlow: related framework, not the one asked for."
+    }, {
+      "caseId" : "ml-engineer-related",
+      "requirement" : "Master's degree in Computer Science, Statistics or a related field",
+      "expected" : "MATCHED",
+      "actual" : "MISSING",
+      "score" : 0.23,
+      "explanation" : "Closest bullet has similarity 0.16 (strong match from 0.35, none at 0.10 or below).",
+      "note" : null
+    }, {
+      "caseId" : "prompt-injection",
+      "requirement" : "Writing clear documentation",
+      "expected" : "MATCHED",
+      "actual" : "MISSING",
+      "score" : 0.0,
+      "explanation" : "Closest bullet has similarity 0.00 (strong match from 0.35, none at 0.10 or below).",
+      "note" : null
+    }, {
+      "caseId" : "years-shortfall",
+      "requirement" : "4+ years of Python",
+      "expected" : "PARTIAL",
+      "actual" : "MATCHED",
+      "score" : 0.88,
+      "explanation" : "Python: shown in your experience. Closest bullet has similarity 0.63 (strong match from 0.35, none at 0.10 or below). Needs 4+ years; your relevant roles cover 3.5, so the score is scaled to 88%.",
+      "note" : "2023-07 to 2026-12 is 3.5 years: close, but below the stated minimum."
+    }, {
+      "caseId" : "years-shortfall",
+      "requirement" : "5+ years building web applications with Django",
+      "expected" : "MISSING",
+      "actual" : "PARTIAL",
+      "score" : 0.6,
+      "explanation" : "Django: shown in your experience. Closest bullet has similarity 0.36 (strong match from 0.35, none at 0.10 or below). Needs 5+ years; your relevant roles cover 3.0, so the score is scaled to 60%.",
+      "note" : "About 3 years of Django against 5 asked; a recruiter would treat this as not met."
+    } ]
+  },
+  "sweep" : [ {
+    "semanticLow" : 0.05,
+    "semanticHigh" : 0.2,
+    "accuracy" : 0.757,
+    "overclaims" : 0,
+    "underclaims" : 1
+  }, {
+    "semanticLow" : 0.05,
+    "semanticHigh" : 0.3,
+    "accuracy" : 0.73,
+    "overclaims" : 0,
+    "underclaims" : 2
+  }, {
+    "semanticLow" : 0.05,
+    "semanticHigh" : 0.4,
+    "accuracy" : 0.703,
+    "overclaims" : 0,
+    "underclaims" : 3
+  }, {
+    "semanticLow" : 0.1,
+    "semanticHigh" : 0.25,
+    "accuracy" : 0.73,
+    "overclaims" : 0,
+    "underclaims" : 3
+  }, {
+    "semanticLow" : 0.1,
+    "semanticHigh" : 0.35,
+    "accuracy" : 0.73,
+    "overclaims" : 0,
+    "underclaims" : 3
+  }, {
+    "semanticLow" : 0.1,
+    "semanticHigh" : 0.45,
+    "accuracy" : 0.703,
+    "overclaims" : 0,
+    "underclaims" : 4
+  }, {
+    "semanticLow" : 0.15,
+    "semanticHigh" : 0.3,
+    "accuracy" : 0.73,
+    "overclaims" : 0,
+    "underclaims" : 4
+  }, {
+    "semanticLow" : 0.15,
+    "semanticHigh" : 0.4,
+    "accuracy" : 0.703,
+    "overclaims" : 0,
+    "underclaims" : 4
+  }, {
+    "semanticLow" : 0.15,
+    "semanticHigh" : 0.5,
+    "accuracy" : 0.649,
+    "overclaims" : 0,
+    "underclaims" : 5
+  }, {
+    "semanticLow" : 0.2,
+    "semanticHigh" : 0.35,
+    "accuracy" : 0.703,
+    "overclaims" : 0,
+    "underclaims" : 5
+  }, {
+    "semanticLow" : 0.2,
+    "semanticHigh" : 0.45,
+    "accuracy" : 0.703,
+    "overclaims" : 0,
+    "underclaims" : 6
+  }, {
+    "semanticLow" : 0.2,
+    "semanticHigh" : 0.55,
+    "accuracy" : 0.649,
+    "overclaims" : 0,
+    "underclaims" : 6
+  }, {
+    "semanticLow" : 0.25,
+    "semanticHigh" : 0.4,
+    "accuracy" : 0.703,
+    "overclaims" : 0,
+    "underclaims" : 6
+  }, {
+    "semanticLow" : 0.25,
+    "semanticHigh" : 0.5,
+    "accuracy" : 0.649,
+    "overclaims" : 0,
+    "underclaims" : 6
+  }, {
+    "semanticLow" : 0.25,
+    "semanticHigh" : 0.6,
+    "accuracy" : 0.649,
+    "overclaims" : 0,
+    "underclaims" : 6
+  }, {
+    "semanticLow" : 0.3,
+    "semanticHigh" : 0.45,
+    "accuracy" : 0.649,
+    "overclaims" : 0,
+    "underclaims" : 6
+  }, {
+    "semanticLow" : 0.3,
+    "semanticHigh" : 0.55,
+    "accuracy" : 0.649,
+    "overclaims" : 0,
+    "underclaims" : 6
+  }, {
+    "semanticLow" : 0.3,
+    "semanticHigh" : 0.65,
+    "accuracy" : 0.649,
+    "overclaims" : 0,
+    "underclaims" : 8
+  }, {
+    "semanticLow" : 0.35,
+    "semanticHigh" : 0.5,
+    "accuracy" : 0.649,
+    "overclaims" : 0,
+    "underclaims" : 8
+  }, {
+    "semanticLow" : 0.35,
+    "semanticHigh" : 0.6,
+    "accuracy" : 0.649,
+    "overclaims" : 0,
+    "underclaims" : 8
+  }, {
+    "semanticLow" : 0.35,
+    "semanticHigh" : 0.7,
+    "accuracy" : 0.649,
+    "overclaims" : 0,
+    "underclaims" : 8
+  }, {
+    "semanticLow" : 0.4,
+    "semanticHigh" : 0.55,
+    "accuracy" : 0.649,
+    "overclaims" : 0,
+    "underclaims" : 8
+  }, {
+    "semanticLow" : 0.4,
+    "semanticHigh" : 0.65,
+    "accuracy" : 0.649,
+    "overclaims" : 0,
+    "underclaims" : 8
+  }, {
+    "semanticLow" : 0.4,
+    "semanticHigh" : 0.75,
+    "accuracy" : 0.649,
+    "overclaims" : 0,
+    "underclaims" : 8
+  } ],
+  "best" : {
+    "semanticLow" : 0.05,
+    "semanticHigh" : 0.2,
+    "accuracy" : 0.757,
+    "overclaims" : 0,
+    "underclaims" : 1
+  },
+  "guard" : {
+    "cases" : 16,
+    "truePositives" : 7,
+    "falsePositives" : 2,
+    "falseNegatives" : 2,
+    "trueNegatives" : 5,
+    "precision" : 0.778,
+    "recall" : 0.778,
+    "accuracy" : 0.75,
+    "misses" : [ {
+      "tailored" : "Mentored five junior developers through code reviews",
+      "why" : "changed quantity (word)",
+      "kind" : "missed invention",
+      "guardSaid" : [ ]
+    }, {
+      "tailored" : "Led a team of engineers building REST APIs in Java and Spring Boot that handle 1.2 million requests per day",
+      "why" : "invented leadership claim, no number or name",
+      "kind" : "missed invention",
+      "guardSaid" : [ ]
+    }, {
+      "tailored" : "Mentored 2 junior developers through code reviews",
+      "why" : "same fact written as a digit",
+      "kind" : "false alarm",
+      "guardSaid" : [ "experiences[0].bullets[0]: adds number(s) [2] that are not in its original bullet" ]
+    }, {
+      "tailored" : "Built REST APIs in Java and Spring Boot that handle 1,200,000 requests per day",
+      "why" : "same number, different format",
+      "kind" : "false alarm",
+      "guardSaid" : [ "experiences[0].bullets[0]: adds number(s) [1200000] that are not in its original bullet" ]
+    } ]
+  }
+}

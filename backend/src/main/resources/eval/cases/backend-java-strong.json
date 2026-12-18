@@ -1,0 +1,146 @@
+{
+  "id": "backend-java-strong",
+  "description": "Java backend engineer vs a Java backend job; skills written as aliases (Postgres, K8s).",
+  "resume": {
+    "headline": "Backend Engineer",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Postgres",
+      "K8s",
+      "Docker"
+    ],
+    "experiences": [
+      {
+        "title": "Backend Engineer",
+        "company": "Harbor Logistics",
+        "startDate": "2021-01",
+        "endDate": "present",
+        "bullets": [
+          "Built Spring Boot microservices in Java for shipment tracking used by 300 warehouses",
+          "Tuned Postgres queries and added indexes, cutting report time from 40 s to 3 s",
+          "Ran services on K8s with Helm charts and blue-green deploys",
+          "Mentored two junior developers through code reviews and pairing"
+        ]
+      },
+      {
+        "title": "Software Developer",
+        "company": "Quill Media",
+        "startDate": "2019-06",
+        "endDate": "2020-12",
+        "bullets": [
+          "Maintained Java REST APIs for the publishing platform"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Northbridge University",
+        "degree": "BSc",
+        "field": "Computer Science",
+        "graduationYear": "2019"
+      }
+    ]
+  },
+  "job": {
+    "title": "Senior Java Engineer",
+    "company": "Example Co",
+    "requirements": [
+      {
+        "text": "3+ years of professional Java development",
+        "priority": "MUST_HAVE",
+        "category": "EXPERIENCE",
+        "skills": [
+          "Java"
+        ],
+        "minYears": 3,
+        "anyOf": false
+      },
+      {
+        "text": "Building microservices with Spring Boot",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "Spring Boot",
+          "Microservices"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Solid PostgreSQL skills",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "PostgreSQL"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Running services on Kubernetes",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "Kubernetes"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Experience with Apache Kafka",
+        "priority": "NICE_TO_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "Kafka"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Mentoring junior engineers",
+        "priority": "NICE_TO_HAVE",
+        "category": "OTHER",
+        "skills": [],
+        "minYears": null,
+        "anyOf": false
+      }
+    ],
+    "responsibilities": []
+  },
+  "expected": [
+    {
+      "requirement": "3+ years of professional Java development",
+      "status": "MATCHED",
+      "evidence": "Java"
+    },
+    {
+      "requirement": "Building microservices with Spring Boot",
+      "status": "MATCHED",
+      "evidence": "Spring Boot microservices"
+    },
+    {
+      "requirement": "Solid PostgreSQL skills",
+      "status": "MATCHED",
+      "evidence": "Postgres"
+    },
+    {
+      "requirement": "Running services on Kubernetes",
+      "status": "MATCHED",
+      "evidence": "K8s"
+    },
+    {
+      "requirement": "Experience with Apache Kafka",
+      "status": "MISSING"
+    },
+    {
+      "requirement": "Mentoring junior engineers",
+      "status": "MATCHED",
+      "evidence": "Mentored"
+    }
+  ],
+  "expectedScore": {
+    "min": 75,
+    "max": 95
+  }
+}

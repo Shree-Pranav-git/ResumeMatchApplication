@@ -1,0 +1,107 @@
+{
+  "id": "ml-engineer-related",
+  "description": "ML engineer with TensorFlow applying to a PyTorch job; related-but-different skill.",
+  "resume": {
+    "headline": "Machine Learning Engineer",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "FastAPI",
+      "GPT-4",
+      "pgvector"
+    ],
+    "experiences": [
+      {
+        "title": "ML Engineer",
+        "company": "Cobalt Insurance",
+        "startDate": "2021-02",
+        "endDate": "present",
+        "bullets": [
+          "Trained claim-fraud models in TensorFlow on 8 million records",
+          "Served models through a FastAPI REST endpoint with p99 under 80 ms",
+          "Built a RAG chatbot for policy documents using GPT-4 and pgvector"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Lakemont University",
+        "degree": "MSc",
+        "field": "Statistics",
+        "graduationYear": "2020"
+      }
+    ]
+  },
+  "job": {
+    "title": "ML Engineer",
+    "company": "Example Co",
+    "requirements": [
+      {
+        "text": "Deep learning with PyTorch",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "PyTorch"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Deploying models behind REST APIs",
+        "priority": "MUST_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "REST APIs"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Experience with LLMs and retrieval-augmented generation",
+        "priority": "NICE_TO_HAVE",
+        "category": "SKILL",
+        "skills": [
+          "LLM",
+          "RAG"
+        ],
+        "minYears": null,
+        "anyOf": false
+      },
+      {
+        "text": "Master's degree in Computer Science, Statistics or a related field",
+        "priority": "MUST_HAVE",
+        "category": "EDUCATION",
+        "skills": [],
+        "minYears": null,
+        "anyOf": false
+      }
+    ],
+    "responsibilities": []
+  },
+  "expected": [
+    {
+      "requirement": "Deep learning with PyTorch",
+      "status": "PARTIAL",
+      "note": "Has TensorFlow: related framework, not the one asked for."
+    },
+    {
+      "requirement": "Deploying models behind REST APIs",
+      "status": "MATCHED",
+      "evidence": "FastAPI"
+    },
+    {
+      "requirement": "Experience with LLMs and retrieval-augmented generation",
+      "status": "MATCHED",
+      "evidence": "RAG"
+    },
+    {
+      "requirement": "Master's degree in Computer Science, Statistics or a related field",
+      "status": "MATCHED",
+      "evidence": "Statistics"
+    }
+  ],
+  "expectedScore": {
+    "min": 65,
+    "max": 95
+  }
+}
